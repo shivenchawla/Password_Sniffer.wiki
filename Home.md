@@ -36,15 +36,17 @@ a)	In the `Android` view, navigate to 'app → res → layout'
 b)	Copy the following code in the `activity_main.xml` file:  
 
 ```xml
-<?xml version="1.0" encoding="utf-8"?> 
-<RelativeLayout 
-	xmlns:android="http://schemas.android.com/apk/res/android"
-	xmlns:tools="http://schemas.android.com/tools"
-	android:layout_width="match_parent"
-	android:layout_height="match_parent"  tools:context="com.example.hackapp.MainActivity"> 
-		<TextView 
-			android:layout_width="wrap_content"         android:layout_height="wrap_content"
-			android:text="Hello World!" />
+<?xml version="1.0" encoding="utf-8"?>  
+<RelativeLayout  
+	xmlns:android="http://schemas.android.com/apk/res/android"  
+	xmlns:tools="http://schemas.android.com/tools"  
+	android:layout_width="match_parent"  
+	android:layout_height="match_parent"  
+	tools:context="com.example.hackapp.MainActivity">  
+		<TextView  
+			android:layout_width="wrap_content"  
+			android:layout_height="wrap_content"   
+			android:text="Hello World!" />  
 </RelativeLayout> 
 ```   
 
@@ -59,16 +61,15 @@ import android.support.v7.app.AppCompatActivity;
 import android.os.Bundle; import android.widget.Toast; 
  
 public class MainActivity extends AppCompatActivity { 
- 
     @Override 
-    protected void onCreate(Bundle savedInstanceState) { 
-        super.onCreate(savedInstanceState);         setContentView(R.layout.activity_main);         Bundle bun = getIntent().getExtras(); 
-        String result1 = bun.getString("Username"); 
-        String result2 = bun.getString("Password"); 
- 
-        Toast.makeText(getBaseContext(), "username: 
-"+result1+ "\npassword: "+result2, 
-Toast.LENGTH_SHORT).show(); 
+    protected void onCreate(Bundle savedInstanceState) 
+	{ 
+        super.onCreate(savedInstanceState); 
+		setContentView(R.layout.activity_main); 
+		Bundle bun = getIntent().getExtras(); 
+		String result1 = bun.getString("Username"); 
+		String result2 = bun.getString("Password"); 
+        Toast.makeText(getBaseContext(), "username: "+result1+ "\npassword: "+result2, Toast.LENGTH_SHORT).show(); 
     } 
 } 
 ```  
