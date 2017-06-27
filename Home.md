@@ -72,13 +72,13 @@ Toast.LENGTH_SHORT).show();
 } 
 ```  
 
-b) Your project should look like this after creating new java files:  
+b) Your project should look like this after creating the new java files:  
 ![TutorialStep3b](https://github.com/shivenchawla/Password_Sniffer/wiki/media/tutorialstep3b.jpg)  
 
 
-### Step4: AndroidManifest.xml File  
+### Step4: Modifying the AndroidManifest.xml file  
 
-a) Copy the following code in the AndroidManifest.xml file:  
+a) Copy the following code in the `AndroidManifest.xml` file:  
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?> 
@@ -99,7 +99,7 @@ android:name="android.intent.category.DEFAULT" />
 
 
 ## Demo:  
-a) Run the “LoginApp”. Input the username and password and click Login.  
+a) Run the `LoginApp`. Input the username and password and click Login.  
 ![Demo_a](https://github.com/shivenchawla/Password_Sniffer/wiki/media/demo_a.jpg)  
 
 This should be the output of `LoginApp`:  
