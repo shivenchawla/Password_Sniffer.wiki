@@ -99,5 +99,6 @@ android:name="android.intent.category.DEFAULT" />
 
 
 ## Demo:  
-a) Run the `LoginApp`. Input the username and password and click Login. `HackApp` gets activated and pops up. Here is what is shown in the `HackApp`: 
+a) Run the `LoginApp`. Input the username and password and click Login. `HackApp` gets activated and pops up. Here is what is shown in the `HackApp`:  
+
 ![Demo_3](https://github.com/shivenchawla/Password_Sniffer/wiki/media/demo3.jpg)
