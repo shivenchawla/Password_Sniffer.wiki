@@ -85,7 +85,8 @@ a) Copy the following code in the `AndroidManifest.xml` file:
 ```xml
 <?xml version="1.0" encoding="utf-8"?> 
 <manifest 
-xmlns:android="http://schemas.android.com/apk/res/android"     package="com.example.hackapp"> 
+xmlns:android="http://schemas.android.com/apk/res/android"  
+package="com.example.hackapp"> 
     <application 
 		android:allowBackup="true" 
 		android:icon="@mipmap/ic_launcher" 
