@@ -46,6 +46,7 @@ b)	Copy the following code in the `activity_main.xml` file:
 			android:layout_width="wrap_content"         android:layout_height="wrap_content"
 			android:text="Hello World!" />
 </RelativeLayout> 
+```   
 
 
 ### Step3: MainActivity File  
@@ -85,12 +86,15 @@ a) Copy the following code in the `AndroidManifest.xml` file:
 <manifest 
 xmlns:android="http://schemas.android.com/apk/res/android"     package="com.example.hackapp"> 
     <application 
-        android:allowBackup="true"         android:icon="@mipmap/ic_launcher"         android:label="@string/app_name"         android:supportsRtl="true"         android:theme="@style/AppTheme">         <activity android:name=".MainActivity"> 
-            <intent-filter>                 <action 
-android:name="com.example.loginapp.LoginActivity" /> 
- 
-                <category 
-android:name="android.intent.category.DEFAULT" /> 
+		android:allowBackup="true" 
+		android:icon="@mipmap/ic_launcher" 
+		android:label="@string/app_name" 
+		android:supportsRtl="true" 
+		android:theme="@style/AppTheme"> 
+		<activity android:name=".MainActivity"> 
+            <intent-filter> 
+				<action android:name="com.example.loginapp.LoginActivity" /> 
+				<category android:name="android.intent.category.DEFAULT" /> 
             </intent-filter> 
         </activity> 
     </application> 
